@@ -63,6 +63,5 @@ The semantic model is built on three core tables:
 ## 👤 Author
 
 **Mahdi Izadi**  
-MSc Engineering | Data Analytics & BI  
-[LinkedIn](https://www.linkedin.com/in/) · [GitHub](https://github.com/)
+MSc Engineering | Data Analytics & BI 
 
